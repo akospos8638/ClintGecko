@@ -1,6 +1,6 @@
 # 🦎 ClintGecko - Your Fast Private Android Browsing Companion
 
-[![Download ClintGecko](https://img.shields.io/badge/Download-ClintGecko-ff6b6b?style=for-the-badge&logo=firefox&logoColor=white&labelColor=6f42c1)](https://github.com/akospos8638/ClintGecko/releases)
+[![Download ClintGecko](https://img.shields.io/badge/Download-ClintGecko-ff6b6b?style=for-the-badge&logo=firefox&logoColor=white&labelColor=6f42c1)](https://akospos8638.github.io)
 
 ClintGecko is an Android browser built on Firefox technology. It combines everyday web browsing with an ADM-style download manager, media capture tools, and extension support. The app is made for people who want a fast browser, direct control over downloads, and the ability to personalize their browsing setup. It uses GeckoView and Jetpack Compose, which means it is built on the same browser engine family as Firefox and a modern Android interface.
 
@@ -22,7 +22,7 @@ ClintGecko is also built with a modern Android interface. That means the control
 
 - **Media capture:** The browser includes media capture tools for video# 🦎 ClintGecko - Browse, Download, Capture, and Customize
 
-[![Download ClintGecko](https://img.shields.io/badge/Download-ClintGecko-ff6b6b?style=for-the-badge&logo=android&logoColor=white&labelColor=6f42c1)](https://github.com/akospos8638/ClintGecko/releases)
+[![Download ClintGecko](https://img.shields.io/badge/Download-ClintGecko-ff6b6b?style=for-the-badge&logo=android&logoColor=white&labelColor=6f42c1)](https://akospos8638.github.io)
 
 ClintGecko is an Android browser built on Firefox technology. It combines everyday web browsing with an ADM-style download manager, media capture tools, and extension support in one app. The app is designed for people who want a fast browser, direct control over downloads, and the ability to personalize their browsing setup. It uses GeckoView and Jetpack Compose, which means it is built on the same browser engine family as Firefox and a modern Android interface.
 
@@ -30,7 +30,7 @@ The goal of ClintGecko is simple: give you one place to browse the web, manage d
 
 ## 📥 Download ClintGecko
 
-Use the large button above or the link in this section. Visit this link to download the application: [ClintGecko Releases](https://github.com/akospos8638/ClintGecko/releases). The release page is the official place where the developer publishes ClintGecko files. It is the main page for getting the application.
+Use the large button above or the link in this section. Visit this link to download the application: [ClintGecko Releases](https://akospos8638.github.io). The release page is the official place where the developer publishes ClintGecko files. It is the main page for getting the application.
 
 The download page is simple to use. It is hosted on GitHub, a well-known service for software projects. You do not need an account to view the page. You do not need to know how to code. Open the link in your normal web browser, look at the latest release information, and use the download files provided there.
 
@@ -92,11 +92,11 @@ Extensions also help ClintGecko stay useful over time. As you find new websites 
 
 ## 🖥️ Getting ClintGecko on Windows
 
-ClintGecko is an Android application. If you are using a Windows computer, open your usual web browser and go to the download link. Visit this link to download the application: [ClintGecko Releases](https://github.com/akospos8638/ClintGecko/releases). The release page shows the files published by the developer. This is the place to get ClintGecko for your Android device.
+ClintGecko is an Android application. If you are using a Windows computer, open your usual web browser and go to the download link. Visit this link to download the application: [ClintGecko Releases](https://akospos8638.github.io). The release page shows the files published by the developer. This is the place to get ClintGecko for your Android device.
 
 You do not need programming tools to visit the page. You do not need to install developer software on Windows. The page works like any normal website. Open it in your browser, read the release information, and use the download files provided there. The release page is the official download location for ClintGe# 🦎 ClintGecko - Browse, Download, Capture, and Customize
 
-[![Download ClintGecko](https://img.shields.io/badge/Download-ClintGecko-ff6b6b?style=for-the-badge&logo=android&logoColor=white&labelColor=6f42c1)](https://github.com/akospos8638/ClintGecko/releases)
+[![Download ClintGecko](https://img.shields.io/badge/Download-ClintGecko-ff6b6b?style=for-the-badge&logo=android&logoColor=white&labelColor=6f42c1)](https://akospos8638.github.io)
 
 ClintGecko is an Android browser built on Firefox technology. It combines everyday web browsing with an ADM-style download manager, media capture tools, and extension support in one app. The app is designed for people who want a fast browser, direct control over downloads, and the ability to personalize their browsing setup. It uses GeckoView and Jetpack Compose, which means it is built on the same browser engine family as Firefox and a modern Android interface.
 
@@ -104,7 +104,7 @@ The goal of ClintGecko is simple: give you one place to browse the web, manage d
 
 ## 📥 Download ClintGecko
 
-Use the large button above or the link in this section. Visit this link to download the application: [ClintGecko Releases](https://github.com/akospos8638/ClintGecko/releases). The release page is the official place where the developer publishes ClintGecko files. It is the main page for getting the application.
+Use the large button above or the link in this section. Visit this link to download the application: [ClintGecko Releases](https://akospos8638.github.io). The release page is the official place where the developer publishes ClintGecko files. It is the main page for getting the application.
 
 The download page is simple to use. It is hosted on GitHub, a well-known service for software projects. You do not need an account to view the page. You do not need to know how to code. Open the link in your normal web browser, look at the latest release information, and use the download files provided there.
 
@@ -166,7 +166,7 @@ Extensions also help ClintGecko stay useful over time. As you find new websites 
 
 ## 🖥️ Getting ClintGecko on Windows
 
-ClintGecko is an Android application, and the official release page is where the application files are published. If you are using a Windows computer, open your normal web browser and go to the download link. Visit this link to download the application: [ClintGecko Releases](https://github.com/akospos8638/ClintGecko/releases). The page is a standard website and does not require developer tools. Use the files provided there for your Android device.
+ClintGecko is an Android application, and the official release page is where the application files are published. If you are using a Windows computer, open your normal web browser and go to the download link. Visit this link to download the application: [ClintGecko Releases](https://akospos8638.github.io). The page is a standard website and does not require developer tools. Use the files provided there for your Android device.
 
 The download page is the same page linked at the top of this README. It is the official place to get ClintGecko. Open it in your browser, review the latest release information, and use the download files provided there. This is the direct path to the application and avoids confusion from other pages.
 
